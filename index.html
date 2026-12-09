@@ -1,0 +1,223 @@
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4eee5">
+    <title>Butter Studio | 黄油捏捏</title>
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- 顶部品牌 -->
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-logo">B</div>
+            <div>
+                <h1>BUTTER STUDIO</h1>
+                <p>YOUR LITTLE SQUISHY WORLD</p>
+            </div>
+        </div>
+
+        <div class="top-status">
+            <span class="status-dot"></span>
+            INTERACTIVE STUDIO
+        </div>
+    </header>
+
+    <main class="workspace">
+
+        <!-- 捏捏选择 -->
+        <section class="selector-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>选择你的捏捏</h2>
+                    <p>CHOOSE YOUR SQUISHY</p>
+                </div>
+
+                <span class="section-tip">左右滑动选择</span>
+            </div>
+
+            <div class="product-track">
+
+                <button class="product-card active"
+                    data-product="butter">
+
+                    <div class="product-picture">🧈</div>
+                    <span>经典黄油</span>
+                    <small>BUTTER</small>
+
+                </button>
+
+                <button class="product-card"
+                    data-product="bread" disabled>
+
+                    <div class="product-picture">🍞</div>
+                    <span>奶油面包</span>
+                    <small>COMING SOON</small>
+
+                </button>
+
+                <button class="product-card"
+                    data-product="strawberry" disabled>
+
+                    <div class="product-picture">🍓</div>
+                    <span>草莓奶油</span>
+                    <small>COMING SOON</small>
+
+                </button>
+
+                <button class="product-card"
+                    data-product="bear" disabled>
+
+                    <div class="product-picture">🐻</div>
+                    <span>小熊软糖</span>
+                    <small>COMING SOON</small>
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- 蜡层设置 -->
+        <section class="layer-section">
+
+            <div class="layer-info">
+                <div>
+                    <h2>脆皮蜡层</h2>
+                    <p>WAX LAYERS</p>
+                </div>
+
+                <div class="layer-number">
+                    <strong id="layer-value">10</strong>
+                    <span>LAYERS</span>
+                </div>
+            </div>
+
+            <div class="slider-container">
+
+                <input
+                    type="range"
+                    id="layer-slider"
+                    min="1"
+                    max="100"
+                    value="10"
+                >
+
+                <div class="slider-labels">
+                    <span>1 层</span>
+                    <span>100 层</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 中央3D展示 -->
+        <section class="stage-section">
+
+            <div class="stage-heading">
+                <div>
+                    <span class="stage-eyebrow">YOUR LITTLE CREATION</span>
+                    <h2>我的捏捏</h2>
+                </div>
+
+                <div class="live-indicator">
+                    <span></span>
+                    LIVE
+                </div>
+            </div>
+
+            <div id="scene-container">
+
+                <div class="scene-hint" id="scene-hint">
+                    按住黄油开始捏压
+                </div>
+
+            </div>
+
+            <div class="stage-bottom">
+                <span>DRAG TO ROTATE</span>
+                <span>PRESS TO SQUISH</span>
+            </div>
+
+        </section>
+
+        <!-- 手感控制 -->
+        <section class="feel-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>选择捏捏手感</h2>
+                    <p>CHOOSE YOUR FEELING</p>
+                </div>
+            </div>
+
+            <div class="feel-options">
+
+                <button class="feel-card active"
+                    data-mode="fast">
+
+                    <span class="feel-icon">⚡</span>
+
+                    <span class="feel-name">
+                        快回弹
+                    </span>
+
+                    <span class="feel-description">
+                        快速恢复
+                    </span>
+
+                </button>
+
+                <button class="feel-card"
+                    data-mode="slow">
+
+                    <span class="feel-icon">🌙</span>
+
+                    <span class="feel-name">
+                        慢回弹
+                    </span>
+
+                    <span class="feel-description">
+                        缓慢恢复
+                    </span>
+
+                </button>
+
+                <button class="feel-card"
+                    data-mode="soft">
+
+                    <span class="feel-icon">☁</span>
+
+                    <span class="feel-name">
+                        捏捏手感
+                    </span>
+
+                    <span class="feel-description">
+                        柔软明显形变
+                    </span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            MADE WITH LOVE · BUTTER STUDIO
+        </footer>
+
+    </main>
+
+</div>
+
+<script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
